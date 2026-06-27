@@ -1,0 +1,43 @@
+# Bluestock Fintech Mutual Fund Analytics
+
+Day 1 project setup and data ingestion for the Mutual Fund Analytics capstone.
+
+## Day 1 Scope
+
+- Create the required project structure: `data/raw`, `data/processed`, `notebooks`, `Scripts`, `sql`, `dashboard`, and `reports`.
+- Install Python dependencies from `requirements.txt`.
+- Load all 10 provided CSV datasets and print shape, dtypes, columns, and sample rows.
+- Fetch live NAV history from `mfapi.in` for HDFC Top 100 and five selected schemes.
+- Explore the fund master dataset by fund house, category, sub-category, and risk grade.
+- Validate that all AMFI codes in `fund_master` exist in `nav_history`.
+
+## Project Structure
+
+```text
+BlueStock Capstone project/
+  data/
+    raw/
+    processed/
+  dashboard/
+  notebooks/
+  reports/
+  Scripts/
+  sql/
+```
+
+## Run Day 1 Scripts
+
+From the project folder:
+
+```bash
+pip install -r ../requirements.txt
+python Scripts/data_ingestion.py
+python Scripts/live_nav_fetch.py
+```
+
+## Day 1 Deliverables
+
+- `Scripts/data_ingestion.py`
+- `Scripts/live_nav_fetch.py`
+- Raw CSV datasets in `data/raw`
+- `notebooks/Day_1.ipynb`
