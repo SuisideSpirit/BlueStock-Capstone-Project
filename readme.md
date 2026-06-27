@@ -41,3 +41,26 @@ python Scripts/live_nav_fetch.py
 - `Scripts/live_nav_fetch.py`
 - Raw CSV datasets in `data/raw`
 - `notebooks/Day_1.ipynb`
+
+## Day 2 Scope
+
+- Clean and validate all 10 raw CSV datasets.
+- Generate 10 cleaned CSV files under `data/processed`.
+- Build a SQLite database at `bluestock_mf.db`.
+- Create SQL schema and analytics queries under `sql`.
+- Document all cleaned dataset columns in `sql/data_dictionary.md`.
+
+## Run Day 2 Pipeline
+
+```bash
+npm install
+node Scripts/day2_clean_load.js
+```
+
+## Day 2 Deliverables
+
+- `data/processed/clean_*.csv`
+- `bluestock_mf.db`
+- `sql/schema.sql`
+- `sql/queries.sql`
+- `sql/data_dictionary.md`

@@ -1,0 +1,24 @@
+{
+  "name": "bluestock-capstone-project",
+  "version": "1.0.0",
+  "description": "Day 1 project setup and data ingestion for the Mutual Fund Analytics capstone.",
+  "main": "index.js",
+  "scripts": {
+    "day2": "node Scripts/day2_clean_load.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuisideSpirit/BlueStock-Capstone-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SuisideSpirit/BlueStock-Capstone-Project/issues"
+  },
+  "homepage": "https://github.com/SuisideSpirit/BlueStock-Capstone-Project#readme",
+  "dependencies": {
+    "sql.js": "^1.14.1"
+  }
+}
